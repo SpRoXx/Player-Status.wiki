@@ -5,9 +5,8 @@ meta.xml
    <script src="client.lua" type="client" />
 </meta>
 `
-
 client side
-`
+
 function outputClick(mouseButton,buttonState,player)
 		local screenW, screenH = guiGetScreenSize()
         local money = getPlayerMoney(localPlayer)
@@ -46,7 +45,7 @@ end
 addEventHandler( "onClick",resourceRoot, frozen1)
 `
 server side
-`
+
 function outputCommand(mouseButton,buttonState,source,player)
    triggerClientEvent ( "onClick", resourceRoot )
 end
